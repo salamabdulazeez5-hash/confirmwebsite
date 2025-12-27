@@ -1,0 +1,39 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: beige;
+}
+.register-form{
+    width: 300px;
+    padding: 20px;
+    background-color: white;
+    margin: 50px auto;
+    border-radius: 8px;
+    padding-left: 3px;
+}
+.register-form input{
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+}
+.register-form button{
+    background-color: orange;
+    color: white;
+    border-radius: 3px;
+}
+h1{
+    text-align: center;
+}
+.hero{
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding: 60px;
+}
+.hero button{
+    background-color: orange;
+    border: none;
+    padding: 12px 20px;
+    color: white;
+    font-size: 16px;
+}
